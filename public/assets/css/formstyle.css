@@ -1,0 +1,324 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;700;800&display=swap');
+
+body{
+    background-image: url("/img/fundo.jpg");
+    background-color: #F1DDD4;
+    background-repeat: no-repeat;
+    background-size: 100vw 100vh;
+    font-family: "Poppins", "sans-serif";
+    padding: 0;
+    margin: 0;
+}
+
+#logo{
+    width: 150px;
+    height: 150px;
+    position: absolute;
+}
+
+#titulo-loja{
+    font-size: 60px;
+    color: #82351d;
+    text-shadow: 3px 3px rgba(157, 60, 68, .4);
+    font-weight: bold;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+}
+
+#campo-menu{
+    background-color: #ad644e;
+    font-size: 28px;
+    text-align: center;
+    color: #f1ddd4;
+    width: 400px;
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    padding: 5px;
+    border-radius: 20px;
+}
+
+#campo-menu p{
+    display: inline;
+}
+
+#voltar{
+    width: 50px;
+    height: 50px;
+    position: absolute;
+    left: 20px;
+    transform: translateY(50px);
+    transition: transform 0.3s ease;
+}
+
+#voltar:hover{
+    transform: translateY(50px) scale(1.1);
+    cursor: pointer;
+}
+
+#campo-botoes{
+    position: absolute;
+    right: 20px;
+    top: 0;
+}
+
+#campo-botoes ul{
+    list-style-type: none;
+    display: flex;
+    gap: 20px;
+}
+
+#campo-botoes ul li a{
+    text-decoration: none;
+    font-size: 20px;
+    background-color: #ad644e;
+    color: #f1ddd4;
+    padding: 5px 15px;
+    border-radius: 10px;   
+}
+
+#campo-botoes ul li{
+    transition: transform 0.3s ease;
+}
+
+#campo-botoes ul li:hover{
+    transform: scale(1.1);
+}
+
+#divisoria{
+    margin-top: 120px;
+    border: 10px solid rgb(189, 122, 41, .4);
+    margin-left: 0;
+}
+
+#botao-continuar{
+    position: absolute;
+    margin-top: 200px;
+    right: 40px;
+    background-color: #ad644e;
+    border: none;
+    font-size: 20px;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    color: #f1ddd4;
+    padding: 5px 15px;
+    border-radius: 10px;
+    transition: transform 0.3s ease;
+}
+
+#botao-continuar img{
+    width: 20px;
+    height: 20px;
+    transform: scaleX(-1);
+}
+
+#botao-continuar:hover{
+    cursor: pointer;
+    transform: scale(1.1);
+}
+
+main{
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+}
+
+.alert {
+    padding: 10px;
+    margin-bottom: 15px;
+    border-radius: 20px;
+    padding: 15px 30px;
+    width: 500px;
+    margin: 50px auto 0;
+}
+
+.success { 
+    background-color: #d4edda; 
+    color: #155724; 
+}
+
+#instrucao-titulo{
+    font-size: 20px;
+    text-align: center;
+    color: #bd7a29;
+}
+
+#endereco-salvo{
+    background-color: rgba(255, 255, 255, 0.9);
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.2);
+    margin: 50px auto 20px auto;
+    width: 500px;
+    font-family: 'Poppins', sans-serif;
+    color: #82351d;
+    font-size: 18px;
+    font-weight: 500;
+}
+
+#form {
+    background-color: rgba(255, 255, 255, 0.9);
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.2);
+    margin: 40px auto;
+    width: 500px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.campo-form {
+    display: flex;
+    flex-direction: column;
+}
+
+.campo-form label {
+    font-weight: bold;
+    margin-bottom: 5px;
+    color: #82351d;
+    font-size: 18px;
+}
+
+.campo-form input {
+    padding: 10px;
+    border: 2px solid #ad644e;
+    border-radius: 10px;
+    font-size: 16px;
+    background-color: #fdf6f4;
+    transition: border-color 0.3s ease;
+}
+
+.campo-form input:focus {
+    outline: none;
+    border-color: #82351d;
+}
+
+.campo-form select {
+    padding: 10px;
+    border: 2px solid #ad644e;
+    border-radius: 10px;
+    font-size: 16px;
+    background-color: #fdf6f4;
+    transition: border-color 0.3s ease;
+    font-family: "Poppins", sans-serif;
+}
+
+.campo-form select:focus {
+    outline: none;
+    border-color: #82351d;
+}
+
+.preco-wrapper {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    background-color: #fdf6f4;
+    border: 2px solid #ad644e;
+    border-radius: 10px;
+    padding: 10px;
+    width: fit-content;
+}
+
+.prefixo {
+    font-weight: bold;
+    color: #82351d;
+    font-size: 16px;
+}
+
+.preco-wrapper input {
+    border: none;
+    outline: none;
+    background: transparent;
+    font-size: 16px;
+    width: 100px;
+    font-family: "Poppins", sans-serif;
+}
+
+input:disabled {
+    background-color: #e5d1c9;
+    color: #a58a7a;
+    cursor: not-allowed;
+}
+
+.preco-wrapper:has(input:disabled) .prefixo {
+    color: #a58a7a;
+}
+
+#botao-enviar {
+    background-color: #ad644e;
+    color: #f1ddd4;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 15px;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+#botao-enviar:hover {
+    background-color: #82351d;
+    transform: scale(1.05);
+}
+
+#carrinho {
+    background-color: rgba(255, 255, 255, 0.9);
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.2);
+    margin: 30px auto 20px auto;
+    width: 500px;
+}
+
+#produtos-carrinho {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.produto {
+    background-color: #fdf6f4;
+    border: 2px solid #ad644e;
+    border-radius: 10px;
+    padding: 10px 15px;
+    font-size: 16px;
+    color: #82351d;
+}
+
+.produto hr{
+    border: 2px solid #ad644e;
+}
+
+#subtotal-compra {
+    font-size: 18px;
+    font-weight: bold;
+    color: #82351d;
+    text-align: right;
+    margin-top: 10px;
+}
+
+#subtotal-compra p{
+    margin: 0;
+}
+
+#form h3 {
+    margin-top: 0;
+    font-size: 22px;
+    color: #bd7a29;
+    text-align: center;
+}
+
+#campos-cartao {
+    margin-top: 20px;
+    display: flex;
+    flex-direction: column;
+}
+
+#campos-cartao .campo-form{
+    margin: 30px 0;
+}
